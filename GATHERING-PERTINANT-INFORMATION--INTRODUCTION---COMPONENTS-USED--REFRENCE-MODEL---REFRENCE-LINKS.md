@@ -9,12 +9,6 @@ Our main aim is to make the lift work smoothly and safely. Along the way, we hop
 
 **COMPONENTS USED**
 
-## Components Required
-
-**List of components used in building the mini scissor lift:**
-
-## Components Required
-
 **List of components used in building the mini scissor lift:**
 
 | Sl. No. | Component Name         | Category            | Quantity              |
