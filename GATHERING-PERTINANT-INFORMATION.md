@@ -1,4 +1,5 @@
-**INTRODUCTION** 
+**INTRODUCTION**
+## Introduction 
 
 
 In this project, our goal is to build a small scissor lift model that can move up and down to lift objects. We are trying to create a system that works using a DC motor, simple mechanical parts, and basic electronics. This lift can be used as part of a car parking system, where vehicles are moved to different levels.
