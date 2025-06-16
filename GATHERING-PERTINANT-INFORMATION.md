@@ -9,7 +9,9 @@ Through this, we want to learn more about how mechanical systems like scissor me
 Our main aim is to make the lift work smoothly and safely. Along the way, we hope to improve our skills in both hardware and software, and understand how simple ideas can be turned into real, working machines.
 
 **COMPONENTS USED**
-#COMPONENTS USED
+
+
+## Components Used
 
 **List of components used in building the mini scissor lift:**
 
@@ -30,13 +32,15 @@ Our main aim is to make the lift work smoothly and safely. Along the way, we hop
 | 13     | Tools (Drill, Solder)  | Tools               | Assembly and wiring            |
 
 **REFRENCE MODEL**
-#REFRENCE MODEL
+
+## Reference Model
 
 <img src="https://github.com/user-attachments/assets/fc797b4a-b153-44d3-9538-44a8db8d9c50" width="300" height="400"/>
 
 
 **REFERENCE LINKS**
-#REFERENCE LINKS
+## Reference Links
+
 
 
 
